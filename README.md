@@ -4,6 +4,9 @@ Dashboard de vendas feito no Power BI com dados fictícios de uma rede de lojas.
 
 Visão geral do dashboard
 <img width="1312" height="727" alt="image" src="https://github.com/user-attachments/assets/e041e0f7-8364-4bb9-828b-33dea84666db" />
+<img width="1314" height="729" alt="image" src="https://github.com/user-attachments/assets/535f5b32-0abf-4dbf-8fb9-0619c4cf14e6" />
+
+
 
 
 ## O que o projeto mostra
